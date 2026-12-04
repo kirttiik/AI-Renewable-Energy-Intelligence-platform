@@ -1,9 +1,9 @@
 {
     "model_version": "v3.0.0-quartz-leakage-free",
-    "timestamp": "2026-12-03T23:35:11.618286",
+    "timestamp": "2026-12-04T12:49:13.683741",
     "training_start": "2020-01-01",
-    "training_end": "2025-12-31",
-    "training_rows": 2192,
+    "training_end": "2026-12-04",
+    "training_rows": 2164,
     "target": "solar_generation_mw",
     "feature_count": 27,
     "features": [
@@ -36,7 +36,7 @@
         "h_mean_30d"
     ],
     "xgboost_parameters": {
-        "n_estimators": 156,
+        "n_estimators": 141,
         "learning_rate": 0.05,
         "max_depth": 6,
         "subsample": 0.8,
@@ -49,13 +49,13 @@
         "n_jobs": -1
     },
     "test_metrics": {
-        "MAE": 497.8807982287661,
-        "RMSE": 680.3650520383488,
-        "R2_Score": 0.9886742943354618,
-        "MAPE": 17978906516.15486
+        "MAE": 564.9501058849959,
+        "RMSE": 719.3922262837136,
+        "R2_Score": 0.9772421481978301,
+        "MAPE": 7.668231868794127
     },
     "uncertainty_offsets": {
-        "p10_offset_mw": -991.7865698073671,
-        "p90_offset_mw": 540.6804558116529
+        "p10_offset_mw": -703.0946258959947,
+        "p90_offset_mw": 1049.4005475125748
     }
 }
