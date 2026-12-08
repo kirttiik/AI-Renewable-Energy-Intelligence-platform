@@ -1,2 +1,2 @@
 Model,Top Driver,Importance %,Business Meaning,Top_Feature,Importance
-Solar,cloud_cover_pct,64.17%,Solar generation is highly predictable based on irradiance and cloud cover.,cloud_cover_pct,0.641746
+Solar,cloud_cover_pct,62.99%,Solar generation is highly predictable based on irradiance and cloud cover.,cloud_cover_pct,0.6298699
