@@ -1,9 +1,9 @@
 KPI,Value,Unit
 Total Generation,14116096.87,MW
-Average Daily Generation,6472.3,MW
+Average Daily Generation,6469.34,MW
 Total CO2 Avoided,67136156.79,Tons
 Total Coal Saved,40936681.35,Tons
 Total Trees Equivalent,3051.66,Million
 High Risk Days,2,Days
 Critical Alert Days,2,Days
-Average Forecast Error,153.55%,%
+Average Forecast Error,160.76%,%
