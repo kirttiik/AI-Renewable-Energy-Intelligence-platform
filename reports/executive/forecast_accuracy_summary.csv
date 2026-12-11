@@ -1,4 +1,4 @@
 Metric,Value,Description
-MAE,7759.21,Mean Absolute Error (MW)
-RMSE,8325.79,Root Mean Squared Error (MW)
-MAPE,140.58,Mean Absolute Percentage Error (%)
+MAE,7583.23,Mean Absolute Error (MW)
+RMSE,8171.84,Root Mean Squared Error (MW)
+MAPE,135.36,Mean Absolute Percentage Error (%)
