@@ -1,9 +1,9 @@
 KPI,Value
 High Risk Days,3
-Medium Risk Days,381
-Low Risk Days,1457
-Weather Warning Days,33
+Medium Risk Days,430
+Low Risk Days,1761
+Weather Warning Days,35
 Critical Alert Days,3
-Average Risk Score,1.16
+Average Risk Score,1.15
 Maximum Risk Score,2.25
 Most Common Risk Factor,CLOUD_CURTAILMENT
