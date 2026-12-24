@@ -1818,381 +1818,382 @@ date,site_name,solar_generation_mw,predicted_solar_generation_mw,co2_avoided_ton
 2025-12-21,Khavda Renewable Energy Park,0.0,0.0,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Favorable weather conditions. Revenue outlook remains favorable.
 2025-12-22,Khavda Renewable Energy Park,0.0,0.0,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Favorable weather conditions. Revenue outlook remains favorable.
 2025-12-23,Khavda Renewable Energy Park,0.0,0.0,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Favorable weather conditions. Revenue outlook remains favorable.
-2025-12-24,Khavda Renewable Energy Park,0.0,19448.959,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2025-12-25,Khavda Renewable Energy Park,0.0,9444.3545,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2025-12-26,Khavda Renewable Energy Park,0.0,19569.99,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2025-12-27,Khavda Renewable Energy Park,0.0,19602.885,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2025-12-28,Khavda Renewable Energy Park,0.0,19582.08,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2025-12-29,Khavda Renewable Energy Park,0.0,19563.162,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2025-12-30,Khavda Renewable Energy Park,0.0,18878.729,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2025-12-31,Khavda Renewable Energy Park,0.0,18557.617,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-01-01,Khavda Renewable Energy Park,9372.300474728509,19703.39,44574.66,27179.67,2.03,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-01-02,Khavda Renewable Energy Park,8964.386716018698,19606.967,42634.62,25996.72,1.94,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-01-03,Khavda Renewable Energy Park,9194.227323800533,19584.502,43727.75,26663.26,1.99,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-01-04,Khavda Renewable Energy Park,9749.14640874951,19648.861,46366.94,28272.52,2.11,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-01-05,Khavda Renewable Energy Park,9632.089512048804,19592.564,45810.22,27933.06,2.08,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-01-06,Khavda Renewable Energy Park,9366.60886154707,19682.865,44547.59,27163.16,2.02,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-01-07,Khavda Renewable Energy Park,9951.087156368252,19698.932,47327.37,28858.16,2.15,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-01-08,Khavda Renewable Energy Park,9642.580520697606,19630.055,45860.12,27963.48,2.08,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-01-09,Khavda Renewable Energy Park,10028.0909018291,19637.47,47693.6,29081.46,2.17,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-01-10,Khavda Renewable Energy Park,10095.497085377438,19642.023,48014.18,29276.94,2.18,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-01-11,Khavda Renewable Energy Park,10205.525488400745,19707.09,48537.48,29596.02,2.21,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-01-12,Khavda Renewable Energy Park,10680.04652572374,19616.98,50794.3,30972.14,2.31,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-01-13,Khavda Renewable Energy Park,9824.049232494715,19628.111,46723.18,28489.74,2.12,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-01-14,Khavda Renewable Energy Park,9538.401356585024,19409.828,45364.64,27661.36,2.06,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-01-15,Khavda Renewable Energy Park,8263.72104567946,19438.83,39302.26,23964.79,1.79,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-01-16,Khavda Renewable Energy Park,7082.439759614569,19429.928,33684.08,20539.08,1.53,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-01-17,Khavda Renewable Energy Park,6428.682472855099,18965.297,30574.82,18643.18,1.39,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-01-18,Khavda Renewable Energy Park,8754.806557279142,19449.773,41637.86,25388.94,1.89,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-01-19,Khavda Renewable Energy Park,9403.127371399498,19433.357,44721.27,27269.07,2.03,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-01-20,Khavda Renewable Energy Park,10039.8712653538,19480.182,47749.62,29115.62,2.17,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-01-21,Khavda Renewable Energy Park,9825.077965618031,19447.516,46728.07,28492.72,2.12,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-01-22,Khavda Renewable Energy Park,8105.134566109022,19607.152,38548.02,23504.89,1.75,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-01-23,Khavda Renewable Energy Park,10096.58288862526,19636.648,48019.35,29280.09,2.18,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-01-24,Khavda Renewable Energy Park,5011.203624028632,17738.87,23833.28,14532.49,1.08,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-01-25,Khavda Renewable Energy Park,1635.315463383281,5779.7715,7777.56,4742.42,0.35,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
-2026-01-26,Khavda Renewable Energy Park,4918.819629723502,17962.197,23393.9,14264.58,1.06,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-01-27,Khavda Renewable Energy Park,10485.123436463608,19483.02,49867.25,30406.86,2.27,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-01-28,Khavda Renewable Energy Park,9005.219654773779,19410.053,42828.82,26115.14,1.95,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-01-29,Khavda Renewable Energy Park,2014.2661834386856,6801.702,9579.85,5841.37,0.44,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
-2026-01-30,Khavda Renewable Energy Park,4628.43688265956,15762.515,22012.84,13422.46,1.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-01-31,Khavda Renewable Energy Park,10701.463192380392,19412.45,50896.16,31034.24,2.31,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-02-01,Khavda Renewable Energy Park,10576.596879451528,19383.941,50302.29,30672.13,2.29,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-02-02,Khavda Renewable Energy Park,10039.286305777789,19376.037,47746.85,29113.93,2.17,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-02-03,Khavda Renewable Energy Park,10954.030739572265,19262.889,52097.37,31766.69,2.37,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-02-04,Khavda Renewable Energy Park,10757.353939180995,19218.422,51161.97,31196.32,2.33,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-02-05,Khavda Renewable Energy Park,11332.29470939837,19236.861,53896.39,32863.66,2.45,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-02-06,Khavda Renewable Energy Park,9282.816556176129,19343.89,44149.08,26920.17,2.01,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-02-07,Khavda Renewable Energy Park,5114.41185420368,16450.258,24324.14,14831.8,1.11,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-02-08,Khavda Renewable Energy Park,11104.976663019444,19076.035,52815.27,32204.43,2.4,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-02-09,Khavda Renewable Energy Park,10981.246519524027,19477.178,52226.81,31845.62,2.37,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-02-10,Khavda Renewable Energy Park,9046.172192746748,19347.459,43023.6,26233.9,1.96,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-02-11,Khavda Renewable Energy Park,10553.520199191078,19190.438,50192.54,30605.21,2.28,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-02-12,Khavda Renewable Energy Park,6805.988241616984,18853.854,32369.28,19737.37,1.47,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-02-13,Khavda Renewable Energy Park,6973.035306201974,18952.264,33163.75,20221.8,1.51,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-02-14,Khavda Renewable Energy Park,11168.227903597086,19018.342,53116.09,32387.86,2.41,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-02-15,Khavda Renewable Energy Park,8807.145872503628,19274.646,41886.79,25540.72,1.9,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-02-16,Khavda Renewable Energy Park,8686.645596405007,19263.012,41313.68,25191.27,1.88,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-02-17,Khavda Renewable Energy Park,10379.436941139846,19173.283,49364.6,30100.36,2.24,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-02-18,Khavda Renewable Energy Park,10161.074210618764,19072.86,48326.07,29467.12,2.2,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-02-19,Khavda Renewable Energy Park,11872.646141534717,19054.01,56466.31,34430.68,2.57,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-02-20,Khavda Renewable Energy Park,12804.909324671851,18988.77,60900.15,37134.24,2.77,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-02-21,Khavda Renewable Energy Park,12638.068875267028,19050.56,60106.66,36650.4,2.73,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-02-22,Khavda Renewable Energy Park,11578.50848918513,19071.373,55067.39,33577.68,2.5,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-02-23,Khavda Renewable Energy Park,11746.73308110988,18844.07,55867.46,34065.52,2.54,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-02-24,Khavda Renewable Energy Park,3998.1058756422126,12238.256,19014.99,11594.5,0.86,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-02-25,Khavda Renewable Energy Park,7665.066110721331,18090.256,36455.05,22228.69,1.66,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-02-26,Khavda Renewable Energy Park,11514.57375916623,19164.87,54763.31,33392.26,2.49,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-02-27,Khavda Renewable Energy Park,11593.341513335548,19034.088,55137.93,33620.69,2.51,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-02-28,Khavda Renewable Energy Park,12235.366026551148,19040.11,58191.4,35482.56,2.65,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-03-01,Khavda Renewable Energy Park,9839.66444931886,18946.4,46797.44,28535.02,2.13,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-03-02,Khavda Renewable Energy Park,10080.938488957598,18884.86,47944.94,29234.72,2.18,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-03-03,Khavda Renewable Energy Park,10796.102784722916,18335.865,51346.27,31308.7,2.33,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-03-04,Khavda Renewable Energy Park,11546.885161855009,18115.322,54916.98,33485.96,2.5,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-03-05,Khavda Renewable Energy Park,13267.10807706296,18466.986,63098.37,38474.62,2.87,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-03-06,Khavda Renewable Energy Park,12446.751741295053,18485.852,59196.75,36095.58,2.69,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-03-07,Khavda Renewable Energy Park,11788.670003200285,18308.383,56066.92,34187.14,2.55,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-03-08,Khavda Renewable Energy Park,8390.446717714112,18228.51,39904.96,24332.3,1.81,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-03-09,Khavda Renewable Energy Park,8974.705773255802,18643.31,42683.7,26026.64,1.94,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-03-10,Khavda Renewable Energy Park,12253.631533225212,17910.053,58278.27,35535.53,2.65,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-03-11,Khavda Renewable Energy Park,10091.081735375596,17998.336,47993.18,29264.14,2.18,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-03-12,Khavda Renewable Energy Park,11571.983041657491,18329.904,55036.35,33558.75,2.5,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-03-13,Khavda Renewable Energy Park,12371.695585305384,18340.133,58839.78,35877.92,2.67,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-03-14,Khavda Renewable Energy Park,12097.486515582172,18208.938,57535.64,35082.71,2.62,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-03-15,Khavda Renewable Energy Park,10904.52823770907,18073.861,51861.93,31623.13,2.36,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-03-16,Khavda Renewable Energy Park,12688.947423618976,18361.29,60348.64,36797.95,2.74,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-03-17,Khavda Renewable Energy Park,8690.048289414352,18346.762,41329.87,25201.14,1.88,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-03-18,Khavda Renewable Energy Park,3861.450960757998,13828.515,18365.06,11198.21,0.83,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-03-19,Khavda Renewable Energy Park,2847.671725850559,10279.789,13543.53,8258.25,0.62,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-03-20,Khavda Renewable Energy Park,11555.7905283727,18552.156,54959.34,33511.8,2.5,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-03-21,Khavda Renewable Energy Park,5433.114658690663,17209.486,25839.9,15756.04,1.17,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-03-22,Khavda Renewable Energy Park,5537.519449890608,17671.443,26336.44,16058.8,1.2,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-03-23,Khavda Renewable Energy Park,6170.760347770348,18536.127,29348.14,17895.21,1.33,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-03-24,Khavda Renewable Energy Park,2159.993758745694,7746.788,10272.93,6263.98,0.47,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
-2026-03-25,Khavda Renewable Energy Park,3930.465265919904,14827.443,18693.29,11398.35,0.85,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-03-26,Khavda Renewable Energy Park,5965.247674708707,18507.46,28370.72,17299.22,1.29,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-03-27,Khavda Renewable Energy Park,11367.116902769225,18331.783,54062.01,32964.64,2.46,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-03-28,Khavda Renewable Energy Park,8938.336440252713,18811.896,42510.73,25921.18,1.93,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-03-29,Khavda Renewable Energy Park,2007.7482703332455,6997.3833,9548.85,5822.47,0.43,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
-2026-03-30,Khavda Renewable Energy Park,8275.04583380295,18343.723,39356.12,23997.64,1.79,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-03-31,Khavda Renewable Energy Park,1255.056048512172,4140.9736,5969.05,3639.66,0.27,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
-2026-04-01,Khavda Renewable Energy Park,831.5144288203029,3094.8438,3954.68,2411.39,0.18,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
-2026-04-02,Khavda Renewable Energy Park,980.3036450716994,3710.9055,4662.32,2842.88,0.21,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
-2026-04-03,Khavda Renewable Energy Park,2561.3013014272547,10074.006,12181.55,7427.78,0.55,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
-2026-04-04,Khavda Renewable Energy Park,10048.549286303947,18072.58,47790.9,29140.8,2.17,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-04-05,Khavda Renewable Energy Park,6572.328006031788,18428.914,31257.99,19059.75,1.42,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-04-06,Khavda Renewable Energy Park,11443.557067155632,18825.488,54425.56,33186.32,2.47,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-04-07,Khavda Renewable Energy Park,12503.013784286226,18746.963,59464.33,36258.74,2.7,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-04-08,Khavda Renewable Energy Park,12845.5431848209,18394.646,61093.4,37252.07,2.78,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-04-09,Khavda Renewable Energy Park,12729.816469710684,17957.852,60543.01,36916.47,2.75,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-04-10,Khavda Renewable Energy Park,12729.50404249473,17735.066,60541.52,36915.56,2.75,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-04-11,Khavda Renewable Energy Park,12829.358917281186,18177.438,61016.43,37205.14,2.77,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-04-12,Khavda Renewable Energy Park,13064.350618764807,17736.008,62134.05,37886.62,2.82,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-04-13,Khavda Renewable Energy Park,12026.722856831406,18035.762,57199.09,34877.5,2.6,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-04-14,Khavda Renewable Energy Park,11138.416221709149,18118.717,52974.3,32301.4,2.41,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-04-15,Khavda Renewable Energy Park,10765.406051476575,18232.633,51200.28,31219.68,2.33,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-04-16,Khavda Renewable Energy Park,3057.5721217295118,10631.224,14541.81,8866.96,0.66,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
-2026-04-17,Khavda Renewable Energy Park,9370.192712234291,18048.543,44564.64,27173.56,2.03,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-04-18,Khavda Renewable Energy Park,5641.440758223948,17850.002,26830.7,16360.18,1.22,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-04-19,Khavda Renewable Energy Park,14508.439778381546,18050.82,69002.14,42074.48,3.14,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-04-20,Khavda Renewable Energy Park,13516.64626557038,18176.26,64285.17,39198.28,2.92,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-04-21,Khavda Renewable Energy Park,11085.271661823976,17960.35,52721.56,32147.29,2.4,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-04-22,Khavda Renewable Energy Park,10466.015336294624,18318.266,49776.37,30351.44,2.26,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-04-23,Khavda Renewable Energy Park,11114.391051860026,18283.883,52860.05,32231.74,2.4,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-04-24,Khavda Renewable Energy Park,9273.77389860126,18422.197,44106.07,26893.94,2.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-04-25,Khavda Renewable Energy Park,11581.930359085796,18324.502,55083.66,33587.6,2.5,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-04-26,Khavda Renewable Energy Park,12653.9444270412,18081.275,60182.16,36696.44,2.74,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-04-27,Khavda Renewable Energy Park,12336.828162660471,18364.018,58673.95,35776.8,2.67,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-04-28,Khavda Renewable Energy Park,13009.694845114678,18327.863,61874.11,37728.12,2.81,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-04-29,Khavda Renewable Energy Park,12329.216868577796,18274.227,58637.76,35754.73,2.67,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-04-30,Khavda Renewable Energy Park,12672.716263034954,18296.123,60271.44,36750.88,2.74,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-05-01,Khavda Renewable Energy Park,12548.054697451687,18195.469,59678.55,36389.36,2.71,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-05-02,Khavda Renewable Energy Park,12462.953774335563,18157.148,59273.81,36142.56,2.69,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-05-03,Khavda Renewable Energy Park,13094.741382755605,18282.484,62278.59,37974.75,2.83,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-05-04,Khavda Renewable Energy Park,13758.982075037493,18302.072,65437.72,39901.05,2.97,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-05-05,Khavda Renewable Energy Park,13735.90712596991,18244.393,65327.97,39834.13,2.97,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-05-06,Khavda Renewable Energy Park,11359.424768233856,18499.049,54025.42,32942.33,2.46,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-05-07,Khavda Renewable Energy Park,13302.884045375258,18463.822,63268.52,38578.36,2.88,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-05-08,Khavda Renewable Energy Park,13443.102019101148,18220.764,63935.39,38985.0,2.91,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-05-09,Khavda Renewable Energy Park,12759.659777779018,18340.719,60684.94,37003.02,2.76,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-05-10,Khavda Renewable Energy Park,13603.499416922892,18306.092,64698.25,39450.15,2.94,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-05-11,Khavda Renewable Energy Park,12711.815328844736,18460.021,60457.39,36864.26,2.75,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-05-12,Khavda Renewable Energy Park,12572.353672113764,17929.309,59794.11,36459.82,2.72,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-05-13,Khavda Renewable Energy Park,12728.487053916302,18057.982,60536.68,36912.61,2.75,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-05-14,Khavda Renewable Energy Park,13115.415087659045,18281.867,62376.92,38034.7,2.84,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-05-15,Khavda Renewable Energy Park,11404.833613625457,18608.844,54241.38,33074.02,2.47,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-05-16,Khavda Renewable Energy Park,11913.19295900506,18236.77,56659.15,34548.26,2.58,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-05-17,Khavda Renewable Energy Park,12543.751888437277,18178.203,59658.08,36376.88,2.71,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-05-18,Khavda Renewable Energy Park,10934.77619676363,18317.61,52005.79,31710.85,2.36,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-05-19,Khavda Renewable Energy Park,14178.08720589552,18287.07,67430.99,41116.46,3.07,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-05-20,Khavda Renewable Energy Park,13671.892008371562,18249.553,65023.52,39648.48,2.96,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-05-21,Khavda Renewable Energy Park,13611.790571277144,18245.34,64737.68,39474.2,2.94,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-05-22,Khavda Renewable Energy Park,13332.535613676311,18162.973,63409.54,38664.36,2.88,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-05-23,Khavda Renewable Energy Park,11763.61312178818,18079.629,55947.75,34114.48,2.54,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-05-24,Khavda Renewable Energy Park,12069.647400436555,18596.451,57403.24,35001.98,2.61,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-05-25,Khavda Renewable Energy Park,9592.931279501574,19069.643,45623.98,27819.5,2.07,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-05-26,Khavda Renewable Energy Park,11772.544284295836,18558.586,55990.22,34140.38,2.55,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-05-27,Khavda Renewable Energy Park,13174.728654487404,18547.828,62659.01,38206.71,2.85,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-05-28,Khavda Renewable Energy Park,11422.419827754047,18758.066,54325.03,33125.02,2.47,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-05-29,Khavda Renewable Energy Park,12023.214402960077,18748.922,57182.4,34867.32,2.6,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-05-30,Khavda Renewable Energy Park,8605.194144500372,19062.328,40926.31,24955.06,1.86,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-05-31,Khavda Renewable Energy Park,10330.620424575436,18763.506,49132.43,29958.8,2.23,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-06-01,Khavda Renewable Energy Park,10381.801123891652,19162.9,49375.85,30107.22,2.24,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-06-02,Khavda Renewable Energy Park,10298.217843441797,18641.596,48978.32,29864.83,2.23,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-06-03,Khavda Renewable Energy Park,13885.084890104014,18528.979,66037.46,40266.75,3.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-06-04,Khavda Renewable Energy Park,10513.699144762835,19319.348,50003.16,30489.73,2.27,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-06-05,Khavda Renewable Energy Park,9888.090070453023,19344.025,47027.75,28675.46,2.14,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-06-06,Khavda Renewable Energy Park,11702.976962492565,19021.354,55659.36,33938.64,2.53,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-06-07,Khavda Renewable Energy Park,11843.36584020682,19120.55,56327.05,34345.76,2.56,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-06-08,Khavda Renewable Energy Park,11713.655409728612,19080.428,55710.14,33969.6,2.53,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-06-09,Khavda Renewable Energy Park,10991.411820048688,19325.04,52275.16,31875.1,2.38,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-06-10,Khavda Renewable Energy Park,12092.12265124569,19187.816,57510.13,35067.16,2.61,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-06-11,Khavda Renewable Energy Park,13815.829339243077,19095.098,65708.08,40065.9,2.99,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-06-12,Khavda Renewable Energy Park,13422.88034211927,19130.412,63839.22,38926.36,2.9,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-06-13,Khavda Renewable Energy Park,10661.17406376941,19339.701,50704.54,30917.4,2.3,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-06-14,Khavda Renewable Energy Park,7180.1379742612025,19672.24,34148.74,20822.4,1.55,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-06-15,Khavda Renewable Energy Park,5766.849099647386,18781.943,27427.13,16723.86,1.25,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-06-16,Khavda Renewable Energy Park,7188.587446298665,19414.686,34188.92,20846.9,1.55,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-06-17,Khavda Renewable Energy Park,10142.116378448807,19183.055,48235.9,29412.14,2.19,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-06-18,Khavda Renewable Energy Park,8881.24412009685,19514.877,42239.2,25755.61,1.92,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-06-19,Khavda Renewable Energy Park,9183.15048832072,19412.592,43675.06,26631.14,1.99,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-06-20,Khavda Renewable Energy Park,9752.037836971393,19408.602,46380.69,28280.91,2.11,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-06-21,Khavda Renewable Energy Park,8750.307690416212,19244.68,41616.46,25375.89,1.89,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-06-22,Khavda Renewable Energy Park,10219.13862591702,19379.516,48602.22,29635.5,2.21,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-06-23,Khavda Renewable Energy Park,8121.137082220845,19579.758,38624.13,23551.3,1.76,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-06-24,Khavda Renewable Energy Park,7531.271199393809,19453.459,35818.72,21840.68,1.63,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-06-25,Khavda Renewable Energy Park,7940.866349537139,19308.492,37766.76,23028.51,1.72,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-06-26,Khavda Renewable Energy Park,8679.914987543842,19006.738,41281.68,25171.76,1.88,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-06-27,Khavda Renewable Energy Park,9850.096964848792,18679.717,46847.06,28565.28,2.13,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-06-28,Khavda Renewable Energy Park,10471.49684128029,19281.443,49802.44,30367.34,2.26,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-06-29,Khavda Renewable Energy Park,7923.295259896859,19465.664,37683.19,22977.56,1.71,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-06-30,Khavda Renewable Energy Park,9184.581155207065,19459.17,43681.87,26635.28,1.99,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-07-01,Khavda Renewable Energy Park,7901.996172088274,19573.617,37581.9,22915.79,1.71,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-07-02,Khavda Renewable Energy Park,7865.882485857131,19115.713,37410.14,22811.06,1.7,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-07-03,Khavda Renewable Energy Park,8305.505116701392,19317.016,39500.98,24085.96,1.8,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-07-04,Khavda Renewable Energy Park,2979.2228763801672,9206.6455,14169.18,8639.75,0.64,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
-2026-07-05,Khavda Renewable Energy Park,1462.9790458436569,5157.8877,6957.93,4242.64,0.32,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
-2026-07-06,Khavda Renewable Energy Park,5346.684339334559,16847.172,25428.83,15505.38,1.16,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-07-07,Khavda Renewable Energy Park,268.4503978379841,810.62164,1276.75,778.5,0.06,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
-2026-07-08,Khavda Renewable Energy Park,6666.116238971844,19172.725,31704.05,19331.74,1.44,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-07-09,Khavda Renewable Energy Park,6952.641701590744,19414.908,33066.76,20162.66,1.5,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-07-10,Khavda Renewable Energy Park,2767.5975573537257,9309.639,13162.7,8026.04,0.6,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
-2026-07-11,Khavda Renewable Energy Park,5289.266228951279,17168.264,25155.75,15338.87,1.14,MEDIUM,NORMAL_OPERATIONS,NORMAL,Moderate weather patterns observed. Monitor generation closely.
-2026-07-12,Khavda Renewable Energy Park,7105.923965031678,19296.438,33795.78,20607.18,1.54,MEDIUM,NORMAL_OPERATIONS,NORMAL,Moderate weather patterns observed. Monitor generation closely.
-2026-07-13,Khavda Renewable Energy Park,5670.124801413896,17345.297,26967.11,16443.36,1.23,MEDIUM,NORMAL_OPERATIONS,NORMAL,Moderate weather patterns observed. Monitor generation closely.
-2026-07-14,Khavda Renewable Energy Park,3822.312382942444,13539.47,18178.92,11084.7,0.83,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-07-15,Khavda Renewable Energy Park,3554.6846324254707,11895.251,16906.08,10308.58,0.77,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
-2026-07-16,Khavda Renewable Energy Park,10979.877341282036,19030.762,52220.3,31841.64,2.37,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-07-17,Khavda Renewable Energy Park,7478.849562928469,18916.504,35569.41,21688.66,1.62,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-07-18,Khavda Renewable Energy Park,4706.759160972319,16719.219,22385.34,13649.6,1.02,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-07-19,Khavda Renewable Energy Park,3431.1092313051686,11108.388,16318.35,9950.22,0.74,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
-2026-07-20,Khavda Renewable Energy Park,1286.163473855254,4559.8296,6117.0,3729.88,0.28,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
-2026-07-21,Khavda Renewable Energy Park,1184.8227860172278,4373.082,5635.02,3435.98,0.26,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
-2026-07-22,Khavda Renewable Energy Park,565.9830044369388,2062.153,2691.81,1641.35,0.12,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
-2026-07-23,Khavda Renewable Energy Park,287.635666357897,907.7134,1368.0,834.14,0.06,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
-2026-07-24,Khavda Renewable Energy Park,8.79444352747275,99.55866,41.83,25.5,0.0,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
-2026-07-25,Khavda Renewable Energy Park,0.0,85.60669,0.0,0.0,0.0,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
-2026-07-26,Khavda Renewable Energy Park,152.53667304972112,516.95703,725.46,442.36,0.03,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
-2026-07-27,Khavda Renewable Energy Park,2669.413058295745,9790.878,12695.73,7741.3,0.58,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
-2026-07-28,Khavda Renewable Energy Park,5005.525225440279,17030.121,23806.28,14516.02,1.08,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-07-29,Khavda Renewable Energy Park,1694.5921819296148,6887.434,8059.48,4914.31,0.37,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
-2026-07-30,Khavda Renewable Energy Park,860.7768990439808,3111.057,4093.86,2496.26,0.19,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
-2026-07-31,Khavda Renewable Energy Park,1311.6848288176984,4645.777,6238.37,3803.88,0.28,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
-2026-08-01,Khavda Renewable Energy Park,2.922790271884945,99.74481,13.9,8.48,0.0,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
-2026-08-02,Khavda Renewable Energy Park,83.84889510707448,193.05032,398.78,243.16,0.02,MEDIUM,WEATHER_WARNING,CLOUD_CURTAILMENT|HEAVY_RAIN,Cloud cover and rainfall may reduce solar generation.
-2026-08-03,Khavda Renewable Energy Park,2025.692462176249,6355.5356,9634.2,5874.51,0.44,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
-2026-08-04,Khavda Renewable Energy Park,2080.2187888494186,7297.497,9893.52,6032.64,0.45,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
-2026-08-05,Khavda Renewable Energy Park,2950.140602382792,10823.303,14030.87,8555.41,0.64,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
-2026-08-06,Khavda Renewable Energy Park,4742.219216727232,15932.832,22553.99,13752.44,1.03,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-08-07,Khavda Renewable Energy Park,6136.643636844631,19161.602,29185.87,17796.26,1.33,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-08-08,Khavda Renewable Energy Park,4954.416883755506,15803.099,23563.21,14367.81,1.07,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-08-09,Khavda Renewable Energy Park,9168.197059499127,19559.752,43603.94,26587.77,1.98,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-08-10,Khavda Renewable Energy Park,4637.366909393987,16334.631,22055.32,13448.36,1.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-08-11,Khavda Renewable Energy Park,979.5285676946444,3002.3665,4658.64,2840.64,0.21,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
-2026-08-12,Khavda Renewable Energy Park,279.6125403499228,892.89856,1329.84,810.88,0.06,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
-2026-08-13,Khavda Renewable Energy Park,4662.549032378806,16433.984,22175.08,13521.39,1.01,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-08-14,Khavda Renewable Energy Park,4943.475302700348,15408.4375,23511.17,14336.08,1.07,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-08-15,Khavda Renewable Energy Park,7090.219167887115,19303.588,33721.08,20561.63,1.53,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-08-16,Khavda Renewable Energy Park,2958.848563250116,9439.324,14072.28,8580.66,0.64,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
-2026-08-17,Khavda Renewable Energy Park,4611.366769987867,14956.342,21931.66,13372.96,1.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-08-18,Khavda Renewable Energy Park,842.2440270703132,3299.0898,4005.72,2442.51,0.18,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
-2026-08-19,Khavda Renewable Energy Park,3173.6932356981592,11323.81,15094.08,9203.71,0.69,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
-2026-08-20,Khavda Renewable Energy Park,5767.269634458619,18492.21,27429.13,16725.08,1.25,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-08-21,Khavda Renewable Energy Park,4194.335458480786,14487.322,19948.26,12163.58,0.91,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-08-22,Khavda Renewable Energy Park,3206.784853455075,11696.911,15251.47,9299.67,0.69,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-08-23,Khavda Renewable Energy Park,4422.584934287929,13959.032,21033.81,12825.5,0.96,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-08-24,Khavda Renewable Energy Park,6660.749269479987,18715.94,31678.53,19316.18,1.44,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-08-25,Khavda Renewable Energy Park,9951.119544723986,19447.598,47327.52,28858.24,2.15,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-08-26,Khavda Renewable Energy Park,6123.347470852615,19128.877,29122.64,17757.71,1.32,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-08-27,Khavda Renewable Energy Park,2844.4115284367317,10098.781,13528.02,8248.8,0.61,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
-2026-08-28,Khavda Renewable Energy Park,2652.6516556559823,8844.835,12616.01,7692.69,0.57,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
-2026-08-29,Khavda Renewable Energy Park,4634.590748597403,16187.416,22042.12,13440.32,1.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-08-30,Khavda Renewable Energy Park,3614.912474957309,12651.714,17192.52,10483.25,0.78,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-08-31,Khavda Renewable Energy Park,2197.97026645758,7476.369,10453.55,6374.12,0.48,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
-2026-09-01,Khavda Renewable Energy Park,4388.262460479971,14277.666,20870.57,12725.96,0.95,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-09-02,Khavda Renewable Energy Park,863.4541448580653,3670.891,4106.58,2504.02,0.19,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
-2026-09-03,Khavda Renewable Energy Park,3857.5065123908353,14250.389,18346.3,11186.77,0.83,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-09-04,Khavda Renewable Energy Park,2369.7222417574453,8199.806,11270.4,6872.2,0.51,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
-2026-09-05,Khavda Renewable Energy Park,5726.450746637848,13404.171,27235.0,16606.71,1.24,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-09-06,Khavda Renewable Energy Park,6655.6016,18086.414,31654.04,19301.24,1.44,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-09-07,Khavda Renewable Energy Park,9386.134,19507.424,44640.45,27219.79,2.03,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-09-08,Khavda Renewable Energy Park,4924.086,19533.01,23418.95,14279.85,1.06,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-09-09,Khavda Renewable Energy Park,5475.0728,19167.102,26039.45,15877.71,1.18,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-09-10,Khavda Renewable Energy Park,7594.1187,18829.338,36117.63,22022.94,1.64,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-09-11,Khavda Renewable Energy Park,8078.924,16822.63,38423.36,23428.88,1.75,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-09-12,Khavda Renewable Energy Park,4583.595,15234.249,21799.58,13292.43,0.99,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-09-13,Khavda Renewable Energy Park,5310.828,9156.653,25258.3,15401.4,1.15,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
-2026-09-14,Khavda Renewable Energy Park,377.2611,3219.6985,1794.25,1094.06,0.08,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
+2025-12-24,Khavda Renewable Energy Park,0.0,0.0,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Favorable weather conditions. Revenue outlook remains favorable.
+2025-12-25,Khavda Renewable Energy Park,0.0,9058.035,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2025-12-26,Khavda Renewable Energy Park,0.0,19545.172,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2025-12-27,Khavda Renewable Energy Park,0.0,19696.662,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2025-12-28,Khavda Renewable Energy Park,0.0,19633.98,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2025-12-29,Khavda Renewable Energy Park,0.0,19499.504,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2025-12-30,Khavda Renewable Energy Park,0.0,18885.436,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2025-12-31,Khavda Renewable Energy Park,0.0,18748.613,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-01-01,Khavda Renewable Energy Park,9372.300474728509,19607.305,44574.66,27179.67,2.03,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-01-02,Khavda Renewable Energy Park,8964.386716018698,19590.39,42634.62,25996.72,1.94,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-01-03,Khavda Renewable Energy Park,9194.227323800533,19505.457,43727.75,26663.26,1.99,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-01-04,Khavda Renewable Energy Park,9749.14640874951,19397.111,46366.94,28272.52,2.11,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-01-05,Khavda Renewable Energy Park,9632.089512048804,19390.93,45810.22,27933.06,2.08,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-01-06,Khavda Renewable Energy Park,9366.60886154707,19590.309,44547.59,27163.16,2.02,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-01-07,Khavda Renewable Energy Park,9951.087156368252,19609.338,47327.37,28858.16,2.15,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-01-08,Khavda Renewable Energy Park,9642.580520697606,19520.023,45860.12,27963.48,2.08,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-01-09,Khavda Renewable Energy Park,10028.0909018291,19488.896,47693.6,29081.46,2.17,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-01-10,Khavda Renewable Energy Park,10095.497085377438,19517.562,48014.18,29276.94,2.18,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-01-11,Khavda Renewable Energy Park,10205.525488400745,19445.148,48537.48,29596.02,2.21,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-01-12,Khavda Renewable Energy Park,10680.04652572374,19519.115,50794.3,30972.14,2.31,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-01-13,Khavda Renewable Energy Park,9824.049232494715,19525.498,46723.18,28489.74,2.12,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-01-14,Khavda Renewable Energy Park,9538.401356585024,19103.578,45364.64,27661.36,2.06,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-01-15,Khavda Renewable Energy Park,8263.72104567946,19297.871,39302.26,23964.79,1.79,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-01-16,Khavda Renewable Energy Park,7082.439759614569,19309.045,33684.08,20539.08,1.53,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-01-17,Khavda Renewable Energy Park,6428.682472855099,18857.93,30574.82,18643.18,1.39,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-01-18,Khavda Renewable Energy Park,8754.806557279142,19293.62,41637.86,25388.94,1.89,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-01-19,Khavda Renewable Energy Park,9403.127371399498,19262.162,44721.27,27269.07,2.03,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-01-20,Khavda Renewable Energy Park,10039.8712653538,19264.662,47749.62,29115.62,2.17,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-01-21,Khavda Renewable Energy Park,9825.077965618031,19228.84,46728.07,28492.72,2.12,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-01-22,Khavda Renewable Energy Park,8105.134566109022,19516.352,38548.02,23504.89,1.75,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-01-23,Khavda Renewable Energy Park,10096.58288862526,19781.236,48019.35,29280.09,2.18,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-01-24,Khavda Renewable Energy Park,5011.203624028632,17533.771,23833.28,14532.49,1.08,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-01-25,Khavda Renewable Energy Park,1635.315463383281,5975.6514,7777.56,4742.42,0.35,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
+2026-01-26,Khavda Renewable Energy Park,4918.819629723502,17633.986,23393.9,14264.58,1.06,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-01-27,Khavda Renewable Energy Park,10485.123436463608,19490.707,49867.25,30406.86,2.27,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-01-28,Khavda Renewable Energy Park,9005.219654773779,19612.936,42828.82,26115.14,1.95,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-01-29,Khavda Renewable Energy Park,2014.2661834386856,6813.6846,9579.85,5841.37,0.44,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
+2026-01-30,Khavda Renewable Energy Park,4628.43688265956,15906.366,22012.84,13422.46,1.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-01-31,Khavda Renewable Energy Park,10701.463192380392,19165.164,50896.16,31034.24,2.31,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-02-01,Khavda Renewable Energy Park,10576.596879451528,19021.857,50302.29,30672.13,2.29,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-02-02,Khavda Renewable Energy Park,10039.286305777789,19189.24,47746.85,29113.93,2.17,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-02-03,Khavda Renewable Energy Park,10954.030739572265,19356.254,52097.37,31766.69,2.37,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-02-04,Khavda Renewable Energy Park,10757.353939180995,19221.248,51161.97,31196.32,2.33,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-02-05,Khavda Renewable Energy Park,11332.29470939837,19143.45,53896.39,32863.66,2.45,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-02-06,Khavda Renewable Energy Park,9282.816556176129,19020.678,44149.08,26920.17,2.01,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-02-07,Khavda Renewable Energy Park,5114.41185420368,16032.844,24324.14,14831.8,1.11,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-02-08,Khavda Renewable Energy Park,11104.976663019444,18745.334,52815.27,32204.43,2.4,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-02-09,Khavda Renewable Energy Park,10981.246519524027,19238.08,52226.81,31845.62,2.37,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-02-10,Khavda Renewable Energy Park,9046.172192746748,19069.178,43023.6,26233.9,1.96,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-02-11,Khavda Renewable Energy Park,10553.520199191078,18966.074,50192.54,30605.21,2.28,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-02-12,Khavda Renewable Energy Park,6805.988241616984,18827.742,32369.28,19737.37,1.47,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-02-13,Khavda Renewable Energy Park,6973.035306201974,18735.994,33163.75,20221.8,1.51,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-02-14,Khavda Renewable Energy Park,11168.227903597086,18731.715,53116.09,32387.86,2.41,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-02-15,Khavda Renewable Energy Park,8807.145872503628,19036.78,41886.79,25540.72,1.9,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-02-16,Khavda Renewable Energy Park,8686.645596405007,19009.836,41313.68,25191.27,1.88,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-02-17,Khavda Renewable Energy Park,10379.436941139846,18805.531,49364.6,30100.36,2.24,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-02-18,Khavda Renewable Energy Park,10161.074210618764,18760.39,48326.07,29467.12,2.2,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-02-19,Khavda Renewable Energy Park,11872.646141534717,18851.844,56466.31,34430.68,2.57,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-02-20,Khavda Renewable Energy Park,12804.909324671851,18806.65,60900.15,37134.24,2.77,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-02-21,Khavda Renewable Energy Park,12638.068875267028,18730.016,60106.66,36650.4,2.73,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-02-22,Khavda Renewable Energy Park,11578.50848918513,18813.95,55067.39,33577.68,2.5,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-02-23,Khavda Renewable Energy Park,11746.73308110988,18818.613,55867.46,34065.52,2.54,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-02-24,Khavda Renewable Energy Park,3998.1058756422126,12656.717,19014.99,11594.5,0.86,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-02-25,Khavda Renewable Energy Park,7665.066110721331,17775.102,36455.05,22228.69,1.66,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-02-26,Khavda Renewable Energy Park,11514.57375916623,19141.266,54763.31,33392.26,2.49,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-02-27,Khavda Renewable Energy Park,11593.341513335548,19127.242,55137.93,33620.69,2.51,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-02-28,Khavda Renewable Energy Park,12235.366026551148,19054.828,58191.4,35482.56,2.65,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-03-01,Khavda Renewable Energy Park,9839.66444931886,18681.744,46797.44,28535.02,2.13,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-03-02,Khavda Renewable Energy Park,10080.938488957598,18482.037,47944.94,29234.72,2.18,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-03-03,Khavda Renewable Energy Park,10796.102784722916,17943.861,51346.27,31308.7,2.33,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-03-04,Khavda Renewable Energy Park,11546.885161855009,17925.205,54916.98,33485.96,2.5,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-03-05,Khavda Renewable Energy Park,13267.10807706296,18456.287,63098.37,38474.62,2.87,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-03-06,Khavda Renewable Energy Park,12446.751741295053,18616.31,59196.75,36095.58,2.69,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-03-07,Khavda Renewable Energy Park,11788.670003200285,18279.518,56066.92,34187.14,2.55,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-03-08,Khavda Renewable Energy Park,8390.446717714112,17629.053,39904.96,24332.3,1.81,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-03-09,Khavda Renewable Energy Park,8974.705773255802,18336.283,42683.7,26026.64,1.94,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-03-10,Khavda Renewable Energy Park,12253.631533225212,17440.975,58278.27,35535.53,2.65,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-03-11,Khavda Renewable Energy Park,10091.081735375596,17835.418,47993.18,29264.14,2.18,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-03-12,Khavda Renewable Energy Park,11571.983041657491,18177.283,55036.35,33558.75,2.5,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-03-13,Khavda Renewable Energy Park,12371.695585305384,18176.365,58839.78,35877.92,2.67,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-03-14,Khavda Renewable Energy Park,12097.486515582172,18042.652,57535.64,35082.71,2.62,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-03-15,Khavda Renewable Energy Park,10904.52823770907,17854.639,51861.93,31623.13,2.36,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-03-16,Khavda Renewable Energy Park,12688.947423618976,18272.637,60348.64,36797.95,2.74,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-03-17,Khavda Renewable Energy Park,8690.048289414352,18318.816,41329.87,25201.14,1.88,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-03-18,Khavda Renewable Energy Park,3861.450960757998,13763.279,18365.06,11198.21,0.83,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-03-19,Khavda Renewable Energy Park,2847.671725850559,10512.538,13543.53,8258.25,0.62,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-03-20,Khavda Renewable Energy Park,11555.7905283727,18336.344,54959.34,33511.8,2.5,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-03-21,Khavda Renewable Energy Park,5433.114658690663,17155.508,25839.9,15756.04,1.17,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-03-22,Khavda Renewable Energy Park,5537.519449890608,17691.742,26336.44,16058.8,1.2,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-03-23,Khavda Renewable Energy Park,6170.760347770348,18384.28,29348.14,17895.21,1.33,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-03-24,Khavda Renewable Energy Park,2159.993758745694,7891.483,10272.93,6263.98,0.47,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
+2026-03-25,Khavda Renewable Energy Park,3930.465265919904,14529.427,18693.29,11398.35,0.85,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-03-26,Khavda Renewable Energy Park,5965.247674708707,18089.898,28370.72,17299.22,1.29,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-03-27,Khavda Renewable Energy Park,11367.116902769225,18239.031,54062.01,32964.64,2.46,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-03-28,Khavda Renewable Energy Park,8938.336440252713,18402.29,42510.73,25921.18,1.93,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-03-29,Khavda Renewable Energy Park,2007.7482703332455,6824.1904,9548.85,5822.47,0.43,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
+2026-03-30,Khavda Renewable Energy Park,8275.04583380295,18358.035,39356.12,23997.64,1.79,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-03-31,Khavda Renewable Energy Park,1255.056048512172,4346.2803,5969.05,3639.66,0.27,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
+2026-04-01,Khavda Renewable Energy Park,831.5144288203029,2992.701,3954.68,2411.39,0.18,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
+2026-04-02,Khavda Renewable Energy Park,980.3036450716994,3491.8467,4662.32,2842.88,0.21,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
+2026-04-03,Khavda Renewable Energy Park,2561.3013014272547,9758.646,12181.55,7427.78,0.55,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
+2026-04-04,Khavda Renewable Energy Park,10048.549286303947,17946.178,47790.9,29140.8,2.17,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-04-05,Khavda Renewable Energy Park,6572.328006031788,17976.895,31257.99,19059.75,1.42,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-04-06,Khavda Renewable Energy Park,11443.557067155632,18706.607,54425.56,33186.32,2.47,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-04-07,Khavda Renewable Energy Park,12503.013784286226,18636.004,59464.33,36258.74,2.7,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-04-08,Khavda Renewable Energy Park,12845.5431848209,18211.295,61093.4,37252.07,2.78,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-04-09,Khavda Renewable Energy Park,12729.816469710684,17774.51,60543.01,36916.47,2.75,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-04-10,Khavda Renewable Energy Park,12729.50404249473,17331.115,60541.52,36915.56,2.75,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-04-11,Khavda Renewable Energy Park,12829.358917281186,18071.422,61016.43,37205.14,2.77,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-04-12,Khavda Renewable Energy Park,13064.350618764807,17474.42,62134.05,37886.62,2.82,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-04-13,Khavda Renewable Energy Park,12026.722856831406,17962.355,57199.09,34877.5,2.6,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-04-14,Khavda Renewable Energy Park,11138.416221709149,17987.75,52974.3,32301.4,2.41,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-04-15,Khavda Renewable Energy Park,10765.406051476575,18012.508,51200.28,31219.68,2.33,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-04-16,Khavda Renewable Energy Park,3057.5721217295118,10632.215,14541.81,8866.96,0.66,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
+2026-04-17,Khavda Renewable Energy Park,9370.192712234291,18053.172,44564.64,27173.56,2.03,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-04-18,Khavda Renewable Energy Park,5641.440758223948,17853.9,26830.7,16360.18,1.22,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-04-19,Khavda Renewable Energy Park,14508.439778381546,17938.48,69002.14,42074.48,3.14,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-04-20,Khavda Renewable Energy Park,13516.64626557038,18171.307,64285.17,39198.28,2.92,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-04-21,Khavda Renewable Energy Park,11085.271661823976,17924.23,52721.56,32147.29,2.4,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-04-22,Khavda Renewable Energy Park,10466.015336294624,18379.547,49776.37,30351.44,2.26,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-04-23,Khavda Renewable Energy Park,11114.391051860026,18125.025,52860.05,32231.74,2.4,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-04-24,Khavda Renewable Energy Park,9273.77389860126,18283.154,44106.07,26893.94,2.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-04-25,Khavda Renewable Energy Park,11581.930359085796,18134.27,55083.66,33587.6,2.5,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-04-26,Khavda Renewable Energy Park,12653.9444270412,17844.043,60182.16,36696.44,2.74,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-04-27,Khavda Renewable Energy Park,12336.828162660471,18092.36,58673.95,35776.8,2.67,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-04-28,Khavda Renewable Energy Park,13009.694845114678,18257.346,61874.11,37728.12,2.81,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-04-29,Khavda Renewable Energy Park,12329.216868577796,18108.744,58637.76,35754.73,2.67,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-04-30,Khavda Renewable Energy Park,12672.716263034954,18022.125,60271.44,36750.88,2.74,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-05-01,Khavda Renewable Energy Park,12548.054697451687,17735.41,59678.55,36389.36,2.71,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-05-02,Khavda Renewable Energy Park,12462.953774335563,17862.904,59273.81,36142.56,2.69,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-05-03,Khavda Renewable Energy Park,13094.741382755605,17947.121,62278.59,37974.75,2.83,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-05-04,Khavda Renewable Energy Park,13758.982075037493,18104.04,65437.72,39901.05,2.97,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-05-05,Khavda Renewable Energy Park,13735.90712596991,17895.018,65327.97,39834.13,2.97,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-05-06,Khavda Renewable Energy Park,11359.424768233856,18216.262,54025.42,32942.33,2.46,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-05-07,Khavda Renewable Energy Park,13302.884045375258,18090.05,63268.52,38578.36,2.88,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-05-08,Khavda Renewable Energy Park,13443.102019101148,18225.268,63935.39,38985.0,2.91,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-05-09,Khavda Renewable Energy Park,12759.659777779018,18262.969,60684.94,37003.02,2.76,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-05-10,Khavda Renewable Energy Park,13603.499416922892,17988.234,64698.25,39450.15,2.94,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-05-11,Khavda Renewable Energy Park,12711.815328844736,18306.03,60457.39,36864.26,2.75,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-05-12,Khavda Renewable Energy Park,12572.353672113764,17521.709,59794.11,36459.82,2.72,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-05-13,Khavda Renewable Energy Park,12728.487053916302,17993.578,60536.68,36912.61,2.75,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-05-14,Khavda Renewable Energy Park,13115.415087659045,18043.092,62376.92,38034.7,2.84,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-05-15,Khavda Renewable Energy Park,11404.833613625457,18104.703,54241.38,33074.02,2.47,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-05-16,Khavda Renewable Energy Park,11913.19295900506,18018.63,56659.15,34548.26,2.58,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-05-17,Khavda Renewable Energy Park,12543.751888437277,17978.299,59658.08,36376.88,2.71,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-05-18,Khavda Renewable Energy Park,10934.77619676363,18065.807,52005.79,31710.85,2.36,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-05-19,Khavda Renewable Energy Park,14178.08720589552,17958.684,67430.99,41116.46,3.07,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-05-20,Khavda Renewable Energy Park,13671.892008371562,17877.252,65023.52,39648.48,2.96,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-05-21,Khavda Renewable Energy Park,13611.790571277144,17925.947,64737.68,39474.2,2.94,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-05-22,Khavda Renewable Energy Park,13332.535613676311,18003.354,63409.54,38664.36,2.88,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-05-23,Khavda Renewable Energy Park,11763.61312178818,17926.506,55947.75,34114.48,2.54,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-05-24,Khavda Renewable Energy Park,12069.647400436555,18163.344,57403.24,35001.98,2.61,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-05-25,Khavda Renewable Energy Park,9592.931279501574,18817.734,45623.98,27819.5,2.07,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-05-26,Khavda Renewable Energy Park,11772.544284295836,18268.045,55990.22,34140.38,2.55,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-05-27,Khavda Renewable Energy Park,13174.728654487404,18149.576,62659.01,38206.71,2.85,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-05-28,Khavda Renewable Energy Park,11422.419827754047,18542.4,54325.03,33125.02,2.47,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-05-29,Khavda Renewable Energy Park,12023.214402960077,18519.47,57182.4,34867.32,2.6,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-05-30,Khavda Renewable Energy Park,8605.194144500372,18915.477,40926.31,24955.06,1.86,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-05-31,Khavda Renewable Energy Park,10330.620424575436,18597.814,49132.43,29958.8,2.23,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-06-01,Khavda Renewable Energy Park,10381.801123891652,18921.828,49375.85,30107.22,2.24,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-06-02,Khavda Renewable Energy Park,10298.217843441797,18546.129,48978.32,29864.83,2.23,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-06-03,Khavda Renewable Energy Park,13885.084890104014,18540.229,66037.46,40266.75,3.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-06-04,Khavda Renewable Energy Park,10513.699144762835,18986.162,50003.16,30489.73,2.27,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-06-05,Khavda Renewable Energy Park,9888.090070453023,18946.438,47027.75,28675.46,2.14,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-06-06,Khavda Renewable Energy Park,11702.976962492565,18799.828,55659.36,33938.64,2.53,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-06-07,Khavda Renewable Energy Park,11843.36584020682,18952.803,56327.05,34345.76,2.56,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-06-08,Khavda Renewable Energy Park,11713.655409728612,18929.768,55710.14,33969.6,2.53,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-06-09,Khavda Renewable Energy Park,10991.411820048688,19248.412,52275.16,31875.1,2.38,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-06-10,Khavda Renewable Energy Park,12092.12265124569,19084.322,57510.13,35067.16,2.61,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-06-11,Khavda Renewable Energy Park,13815.829339243077,19078.227,65708.08,40065.9,2.99,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-06-12,Khavda Renewable Energy Park,13422.88034211927,19082.713,63839.22,38926.36,2.9,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-06-13,Khavda Renewable Energy Park,10661.17406376941,19136.254,50704.54,30917.4,2.3,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-06-14,Khavda Renewable Energy Park,7180.1379742612025,19524.838,34148.74,20822.4,1.55,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-06-15,Khavda Renewable Energy Park,5766.849099647386,18625.414,27427.13,16723.86,1.25,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-06-16,Khavda Renewable Energy Park,7188.587446298665,19220.707,34188.92,20846.9,1.55,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-06-17,Khavda Renewable Energy Park,10142.116378448807,19179.42,48235.9,29412.14,2.19,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-06-18,Khavda Renewable Energy Park,8881.24412009685,19297.092,42239.2,25755.61,1.92,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-06-19,Khavda Renewable Energy Park,9183.15048832072,19118.049,43675.06,26631.14,1.99,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-06-20,Khavda Renewable Energy Park,9752.037836971393,19073.98,46380.69,28280.91,2.11,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-06-21,Khavda Renewable Energy Park,8750.307690416212,19141.17,41616.46,25375.89,1.89,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-06-22,Khavda Renewable Energy Park,10219.13862591702,19115.996,48602.22,29635.5,2.21,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-06-23,Khavda Renewable Energy Park,8121.137082220845,19215.012,38624.13,23551.3,1.76,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-06-24,Khavda Renewable Energy Park,7531.271199393809,19451.006,35818.72,21840.68,1.63,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-06-25,Khavda Renewable Energy Park,7940.866349537139,19166.06,37766.76,23028.51,1.72,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-06-26,Khavda Renewable Energy Park,8679.914987543842,18820.299,41281.68,25171.76,1.88,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-06-27,Khavda Renewable Energy Park,9850.096964848792,18826.848,46847.06,28565.28,2.13,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-06-28,Khavda Renewable Energy Park,10471.49684128029,19259.248,49802.44,30367.34,2.26,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-06-29,Khavda Renewable Energy Park,7923.295259896859,19298.014,37683.19,22977.56,1.71,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-06-30,Khavda Renewable Energy Park,9184.581155207065,19273.756,43681.87,26635.28,1.99,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-07-01,Khavda Renewable Energy Park,7901.996172088274,19398.346,37581.9,22915.79,1.71,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-07-02,Khavda Renewable Energy Park,7865.882485857131,19244.363,37410.14,22811.06,1.7,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-07-03,Khavda Renewable Energy Park,8305.505116701392,19179.842,39500.98,24085.96,1.8,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-07-04,Khavda Renewable Energy Park,2979.2228763801672,9043.687,14169.18,8639.75,0.64,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
+2026-07-05,Khavda Renewable Energy Park,1462.9790458436569,5098.0454,6957.93,4242.64,0.32,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
+2026-07-06,Khavda Renewable Energy Park,5346.684339334559,16632.84,25428.83,15505.38,1.16,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-07-07,Khavda Renewable Energy Park,268.4503978379841,889.23773,1276.75,778.5,0.06,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
+2026-07-08,Khavda Renewable Energy Park,6666.116238971844,19261.648,31704.05,19331.74,1.44,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-07-09,Khavda Renewable Energy Park,6952.641701590744,19466.338,33066.76,20162.66,1.5,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-07-10,Khavda Renewable Energy Park,2767.5975573537257,9100.33,13162.7,8026.04,0.6,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
+2026-07-11,Khavda Renewable Energy Park,5289.266228951279,17221.865,25155.75,15338.87,1.14,MEDIUM,NORMAL_OPERATIONS,NORMAL,Moderate weather patterns observed. Monitor generation closely.
+2026-07-12,Khavda Renewable Energy Park,7105.923965031678,19360.027,33795.78,20607.18,1.54,MEDIUM,NORMAL_OPERATIONS,NORMAL,Moderate weather patterns observed. Monitor generation closely.
+2026-07-13,Khavda Renewable Energy Park,5670.124801413896,17391.77,26967.11,16443.36,1.23,MEDIUM,NORMAL_OPERATIONS,NORMAL,Moderate weather patterns observed. Monitor generation closely.
+2026-07-14,Khavda Renewable Energy Park,3822.312382942444,13596.018,18178.92,11084.7,0.83,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-07-15,Khavda Renewable Energy Park,3554.6846324254707,11903.55,16906.08,10308.58,0.77,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
+2026-07-16,Khavda Renewable Energy Park,10979.877341282036,18985.904,52220.3,31841.64,2.37,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-07-17,Khavda Renewable Energy Park,7478.849562928469,18828.662,35569.41,21688.66,1.62,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-07-18,Khavda Renewable Energy Park,4706.759160972319,16399.025,22385.34,13649.6,1.02,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-07-19,Khavda Renewable Energy Park,3431.1092313051686,11155.695,16318.35,9950.22,0.74,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
+2026-07-20,Khavda Renewable Energy Park,1286.163473855254,4747.16,6117.0,3729.88,0.28,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
+2026-07-21,Khavda Renewable Energy Park,1184.8227860172278,4241.59,5635.02,3435.98,0.26,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
+2026-07-22,Khavda Renewable Energy Park,565.9830044369388,2038.15,2691.81,1641.35,0.12,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
+2026-07-23,Khavda Renewable Energy Park,287.635666357897,790.6259,1368.0,834.14,0.06,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
+2026-07-24,Khavda Renewable Energy Park,8.79444352747275,74.903305,41.83,25.5,0.0,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
+2026-07-25,Khavda Renewable Energy Park,0.0,23.261774,0.0,0.0,0.0,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
+2026-07-26,Khavda Renewable Energy Park,152.53667304972112,475.92905,725.46,442.36,0.03,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
+2026-07-27,Khavda Renewable Energy Park,2669.413058295745,9549.412,12695.73,7741.3,0.58,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
+2026-07-28,Khavda Renewable Energy Park,5005.525225440279,16925.994,23806.28,14516.02,1.08,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-07-29,Khavda Renewable Energy Park,1694.5921819296148,6706.8237,8059.48,4914.31,0.37,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
+2026-07-30,Khavda Renewable Energy Park,860.7768990439808,3145.3225,4093.86,2496.26,0.19,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
+2026-07-31,Khavda Renewable Energy Park,1311.6848288176984,4249.517,6238.37,3803.88,0.28,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
+2026-08-01,Khavda Renewable Energy Park,2.922790271884945,43.825253,13.9,8.48,0.0,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
+2026-08-02,Khavda Renewable Energy Park,83.84889510707448,159.79709,398.78,243.16,0.02,MEDIUM,WEATHER_WARNING,CLOUD_CURTAILMENT|HEAVY_RAIN,Cloud cover and rainfall may reduce solar generation.
+2026-08-03,Khavda Renewable Energy Park,2025.692462176249,6247.2686,9634.2,5874.51,0.44,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
+2026-08-04,Khavda Renewable Energy Park,2080.2187888494186,7148.7256,9893.52,6032.64,0.45,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
+2026-08-05,Khavda Renewable Energy Park,2950.140602382792,10658.161,14030.87,8555.41,0.64,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
+2026-08-06,Khavda Renewable Energy Park,4742.219216727232,15696.468,22553.99,13752.44,1.03,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-08-07,Khavda Renewable Energy Park,6136.643636844631,19001.096,29185.87,17796.26,1.33,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-08-08,Khavda Renewable Energy Park,4954.416883755506,15783.182,23563.21,14367.81,1.07,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-08-09,Khavda Renewable Energy Park,9168.197059499127,19451.428,43603.94,26587.77,1.98,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-08-10,Khavda Renewable Energy Park,4637.366909393987,16250.273,22055.32,13448.36,1.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-08-11,Khavda Renewable Energy Park,979.5285676946444,2937.5889,4658.64,2840.64,0.21,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
+2026-08-12,Khavda Renewable Energy Park,279.6125403499228,823.20294,1329.84,810.88,0.06,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
+2026-08-13,Khavda Renewable Energy Park,4662.549032378806,16220.265,22175.08,13521.39,1.01,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-08-14,Khavda Renewable Energy Park,4943.475302700348,15396.867,23511.17,14336.08,1.07,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-08-15,Khavda Renewable Energy Park,7090.219167887115,19186.271,33721.08,20561.63,1.53,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-08-16,Khavda Renewable Energy Park,2958.848563250116,9437.69,14072.28,8580.66,0.64,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
+2026-08-17,Khavda Renewable Energy Park,4611.366769987867,14991.653,21931.66,13372.96,1.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-08-18,Khavda Renewable Energy Park,842.2440270703132,3221.909,4005.72,2442.51,0.18,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
+2026-08-19,Khavda Renewable Energy Park,3173.6932356981592,11367.142,15094.08,9203.71,0.69,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
+2026-08-20,Khavda Renewable Energy Park,5767.269634458619,18665.852,27429.13,16725.08,1.25,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-08-21,Khavda Renewable Energy Park,4194.335458480786,14601.427,19948.26,12163.58,0.91,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-08-22,Khavda Renewable Energy Park,3206.784853455075,11826.74,15251.47,9299.67,0.69,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-08-23,Khavda Renewable Energy Park,4422.584934287929,13956.426,21033.81,12825.5,0.96,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-08-24,Khavda Renewable Energy Park,6660.749269479987,18797.455,31678.53,19316.18,1.44,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-08-25,Khavda Renewable Energy Park,9951.119544723986,19333.963,47327.52,28858.24,2.15,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-08-26,Khavda Renewable Energy Park,6123.347470852615,19004.5,29122.64,17757.71,1.32,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-08-27,Khavda Renewable Energy Park,2844.4115284367317,10095.405,13528.02,8248.8,0.61,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
+2026-08-28,Khavda Renewable Energy Park,2652.6516556559823,8853.624,12616.01,7692.69,0.57,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
+2026-08-29,Khavda Renewable Energy Park,4634.590748597403,16237.509,22042.12,13440.32,1.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-08-30,Khavda Renewable Energy Park,3614.912474957309,12600.348,17192.52,10483.25,0.78,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-08-31,Khavda Renewable Energy Park,2197.97026645758,7601.8833,10453.55,6374.12,0.48,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
+2026-09-01,Khavda Renewable Energy Park,4388.262460479971,14472.437,20870.57,12725.96,0.95,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-09-02,Khavda Renewable Energy Park,863.4541448580653,3617.039,4106.58,2504.02,0.19,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
+2026-09-03,Khavda Renewable Energy Park,3857.5065123908353,14092.377,18346.3,11186.77,0.83,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-09-04,Khavda Renewable Energy Park,2369.7222417574453,8225.49,11270.4,6872.2,0.51,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
+2026-09-05,Khavda Renewable Energy Park,5726.450746637848,13745.935,27235.0,16606.71,1.24,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-09-06,Khavda Renewable Energy Park,6655.6016,17761.787,31654.04,19301.24,1.44,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-09-07,Khavda Renewable Energy Park,9386.134,19563.018,44640.45,27219.79,2.03,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-09-08,Khavda Renewable Energy Park,4924.086,19552.479,23418.95,14279.85,1.06,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-09-09,Khavda Renewable Energy Park,5475.0728,19038.363,26039.45,15877.71,1.18,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-09-10,Khavda Renewable Energy Park,7594.1187,18866.295,36117.63,22022.94,1.64,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-09-11,Khavda Renewable Energy Park,8078.924,16468.707,38423.36,23428.88,1.75,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-09-12,Khavda Renewable Energy Park,4583.595,14828.231,21799.58,13292.43,0.99,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-09-13,Khavda Renewable Energy Park,5310.828,9312.664,25258.3,15401.4,1.15,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
+2026-09-14,Khavda Renewable Energy Park,377.2611,3443.2734,1794.25,1094.06,0.08,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
 2026-09-15,Khavda Renewable Energy Park,5011.7725,0.0,23835.99,14534.14,1.08,MEDIUM,WEATHER_WARNING,CLOUD_CURTAILMENT|HEAVY_RAIN,Cloud cover and rainfall may reduce solar generation.
-2026-09-16,Khavda Renewable Energy Park,6522.0654,5040.4697,31018.94,18913.99,1.41,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
-2026-09-17,Khavda Renewable Energy Park,10673.868,4832.978,50764.92,30954.22,2.31,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
-2026-09-18,Khavda Renewable Energy Park,10841.603,19380.875,51562.66,31440.65,2.34,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-09-19,Khavda Renewable Energy Park,0.0,19064.018,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-09-20,Khavda Renewable Energy Park,0.0,18784.338,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-09-21,Khavda Renewable Energy Park,0.0,18606.494,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-09-22,Khavda Renewable Energy Park,0.0,18703.658,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-09-23,Khavda Renewable Energy Park,0.0,18705.27,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-09-24,Khavda Renewable Energy Park,0.0,18379.572,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-09-25,Khavda Renewable Energy Park,0.0,18969.95,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-09-26,Khavda Renewable Energy Park,0.0,19431.355,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-09-27,Khavda Renewable Energy Park,0.0,19584.363,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-09-28,Khavda Renewable Energy Park,0.0,19298.184,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-09-29,Khavda Renewable Energy Park,0.0,19159.871,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-09-30,Khavda Renewable Energy Park,0.0,18808.324,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-10-01,Khavda Renewable Energy Park,0.0,18920.05,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-10-02,Khavda Renewable Energy Park,0.0,18655.12,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-10-03,Khavda Renewable Energy Park,0.0,18856.637,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-10-04,Khavda Renewable Energy Park,0.0,19042.201,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-10-05,Khavda Renewable Energy Park,0.0,19097.365,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-10-06,Khavda Renewable Energy Park,0.0,19149.66,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-10-07,Khavda Renewable Energy Park,0.0,18872.268,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-10-08,Khavda Renewable Energy Park,0.0,18684.578,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-10-09,Khavda Renewable Energy Park,0.0,18965.773,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-10-10,Khavda Renewable Energy Park,0.0,19105.137,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-10-11,Khavda Renewable Energy Park,0.0,19055.006,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-10-12,Khavda Renewable Energy Park,0.0,18878.393,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-10-13,Khavda Renewable Energy Park,0.0,18668.709,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-10-14,Khavda Renewable Energy Park,0.0,18711.016,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-10-15,Khavda Renewable Energy Park,0.0,18904.29,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-10-16,Khavda Renewable Energy Park,0.0,18849.652,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-10-17,Khavda Renewable Energy Park,0.0,18784.455,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-10-18,Khavda Renewable Energy Park,0.0,18676.32,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-10-19,Khavda Renewable Energy Park,0.0,18692.49,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-10-20,Khavda Renewable Energy Park,0.0,18587.246,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-10-21,Khavda Renewable Energy Park,0.0,18582.125,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-10-22,Khavda Renewable Energy Park,0.0,18684.166,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-10-23,Khavda Renewable Energy Park,0.0,18801.168,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-10-24,Khavda Renewable Energy Park,0.0,19180.547,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-10-25,Khavda Renewable Energy Park,0.0,18681.809,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-10-26,Khavda Renewable Energy Park,0.0,18738.227,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-10-27,Khavda Renewable Energy Park,0.0,18781.586,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-10-28,Khavda Renewable Energy Park,0.0,18769.084,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-10-29,Khavda Renewable Energy Park,0.0,18915.188,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-10-30,Khavda Renewable Energy Park,0.0,18885.607,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-10-31,Khavda Renewable Energy Park,0.0,18873.406,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-11-01,Khavda Renewable Energy Park,0.0,18830.197,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-11-02,Khavda Renewable Energy Park,0.0,18927.57,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-11-03,Khavda Renewable Energy Park,0.0,18974.365,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-11-04,Khavda Renewable Energy Park,0.0,18926.246,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-11-05,Khavda Renewable Energy Park,0.0,19010.654,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-11-06,Khavda Renewable Energy Park,0.0,18980.273,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-11-07,Khavda Renewable Energy Park,0.0,18989.588,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-11-08,Khavda Renewable Energy Park,0.0,18980.516,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-11-09,Khavda Renewable Energy Park,0.0,18851.086,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-11-10,Khavda Renewable Energy Park,0.0,19128.283,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-11-11,Khavda Renewable Energy Park,0.0,19061.164,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-11-12,Khavda Renewable Energy Park,0.0,19154.42,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-11-13,Khavda Renewable Energy Park,0.0,19083.072,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-11-14,Khavda Renewable Energy Park,0.0,18882.076,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-11-15,Khavda Renewable Energy Park,0.0,18889.242,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-11-16,Khavda Renewable Energy Park,0.0,19108.58,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-11-17,Khavda Renewable Energy Park,0.0,19198.58,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-11-18,Khavda Renewable Energy Park,0.0,19206.191,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-11-19,Khavda Renewable Energy Park,0.0,19183.758,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-11-20,Khavda Renewable Energy Park,0.0,19231.229,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-11-21,Khavda Renewable Energy Park,0.0,19093.39,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-11-22,Khavda Renewable Energy Park,0.0,19197.07,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-11-23,Khavda Renewable Energy Park,0.0,19277.977,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-11-24,Khavda Renewable Energy Park,0.0,19113.59,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-11-25,Khavda Renewable Energy Park,0.0,19159.217,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-11-26,Khavda Renewable Energy Park,0.0,19212.197,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-11-27,Khavda Renewable Energy Park,0.0,19232.406,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-11-28,Khavda Renewable Energy Park,0.0,19225.55,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-11-29,Khavda Renewable Energy Park,0.0,19257.215,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-11-30,Khavda Renewable Energy Park,0.0,19236.908,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-12-01,Khavda Renewable Energy Park,0.0,19339.475,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-12-02,Khavda Renewable Energy Park,0.0,19295.094,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-12-03,Khavda Renewable Energy Park,0.0,13042.183,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-12-04,Khavda Renewable Energy Park,0.0,19227.404,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-12-05,Khavda Renewable Energy Park,0.0,18652.363,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-12-06,Khavda Renewable Energy Park,0.0,18709.988,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-12-07,Khavda Renewable Energy Park,0.0,19072.414,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-12-08,Khavda Renewable Energy Park,0.0,19082.41,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-12-09,Khavda Renewable Energy Park,0.0,19121.658,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-12-10,Khavda Renewable Energy Park,0.0,17685.518,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-12-11,Khavda Renewable Energy Park,0.0,18907.625,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-12-12,Khavda Renewable Energy Park,0.0,19220.252,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-12-13,Khavda Renewable Energy Park,0.0,19416.135,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-12-14,Khavda Renewable Energy Park,0.0,19477.467,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-12-15,Khavda Renewable Energy Park,0.0,19329.805,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-12-16,Khavda Renewable Energy Park,0.0,19497.945,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-12-17,Khavda Renewable Energy Park,0.0,8225.023,0.0,0.0,0.0,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
-2026-12-18,Khavda Renewable Energy Park,0.0,11039.459,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-12-19,Khavda Renewable Energy Park,0.0,10411.79,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-12-20,Khavda Renewable Energy Park,0.0,998.7128,0.0,0.0,0.0,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
-2026-12-21,Khavda Renewable Energy Park,0.0,10352.09,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-12-22,Khavda Renewable Energy Park,0.0,19506.406,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-12-23,Khavda Renewable Energy Park,0.0,19635.283,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-12-24,Khavda Renewable Energy Park,0.0,19377.8,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-12-25,Khavda Renewable Energy Park,0.0,19348.834,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-12-26,Khavda Renewable Energy Park,0.0,19447.924,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-12-27,Khavda Renewable Energy Park,0.0,19398.123,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-12-28,Khavda Renewable Energy Park,0.0,19534.041,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-12-29,Khavda Renewable Energy Park,0.0,19712.346,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-12-30,Khavda Renewable Energy Park,0.0,19329.951,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2026-12-31,Khavda Renewable Energy Park,0.0,8657.335,0.0,0.0,0.0,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
-2027-01-01,Khavda Renewable Energy Park,0.0,19042.383,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2027-01-02,Khavda Renewable Energy Park,0.0,19122.773,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2027-01-03,Khavda Renewable Energy Park,0.0,19312.684,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2027-01-04,Khavda Renewable Energy Park,0.0,19524.47,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
-2027-01-05,Khavda Renewable Energy Park,0.0,18926.34,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-09-16,Khavda Renewable Energy Park,6522.0654,4929.8936,31018.94,18913.99,1.41,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
+2026-09-17,Khavda Renewable Energy Park,10673.868,4705.623,50764.92,30954.22,2.31,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
+2026-09-18,Khavda Renewable Energy Park,10841.603,19439.652,51562.66,31440.65,2.34,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-09-19,Khavda Renewable Energy Park,0.0,19064.783,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-09-20,Khavda Renewable Energy Park,0.0,18675.72,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-09-21,Khavda Renewable Energy Park,0.0,18586.277,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-09-22,Khavda Renewable Energy Park,0.0,18458.908,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-09-23,Khavda Renewable Energy Park,0.0,18706.387,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-09-24,Khavda Renewable Energy Park,0.0,18434.03,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-09-25,Khavda Renewable Energy Park,0.0,18838.926,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-09-26,Khavda Renewable Energy Park,0.0,19377.426,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-09-27,Khavda Renewable Energy Park,0.0,19569.059,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-09-28,Khavda Renewable Energy Park,0.0,19300.486,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-09-29,Khavda Renewable Energy Park,0.0,19200.238,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-09-30,Khavda Renewable Energy Park,0.0,18988.21,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-10-01,Khavda Renewable Energy Park,0.0,18724.05,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-10-02,Khavda Renewable Energy Park,0.0,18259.404,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-10-03,Khavda Renewable Energy Park,0.0,18595.768,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-10-04,Khavda Renewable Energy Park,0.0,18885.074,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-10-05,Khavda Renewable Energy Park,0.0,19027.496,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-10-06,Khavda Renewable Energy Park,0.0,18911.201,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-10-07,Khavda Renewable Energy Park,0.0,18698.865,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-10-08,Khavda Renewable Energy Park,0.0,18620.451,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-10-09,Khavda Renewable Energy Park,0.0,18885.184,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-10-10,Khavda Renewable Energy Park,0.0,18998.848,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-10-11,Khavda Renewable Energy Park,0.0,19088.592,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-10-12,Khavda Renewable Energy Park,0.0,18784.326,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-10-13,Khavda Renewable Energy Park,0.0,18327.645,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-10-14,Khavda Renewable Energy Park,0.0,18408.133,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-10-15,Khavda Renewable Energy Park,0.0,18773.004,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-10-16,Khavda Renewable Energy Park,0.0,18565.178,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-10-17,Khavda Renewable Energy Park,0.0,18628.57,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-10-18,Khavda Renewable Energy Park,0.0,18212.232,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-10-19,Khavda Renewable Energy Park,0.0,18162.873,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-10-20,Khavda Renewable Energy Park,0.0,18201.264,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-10-21,Khavda Renewable Energy Park,0.0,18166.87,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-10-22,Khavda Renewable Energy Park,0.0,18284.8,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-10-23,Khavda Renewable Energy Park,0.0,18502.826,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-10-24,Khavda Renewable Energy Park,0.0,19093.17,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-10-25,Khavda Renewable Energy Park,0.0,18297.523,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-10-26,Khavda Renewable Energy Park,0.0,18394.635,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-10-27,Khavda Renewable Energy Park,0.0,18385.213,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-10-28,Khavda Renewable Energy Park,0.0,18340.525,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-10-29,Khavda Renewable Energy Park,0.0,18576.898,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-10-30,Khavda Renewable Energy Park,0.0,18527.41,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-10-31,Khavda Renewable Energy Park,0.0,18769.508,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-11-01,Khavda Renewable Energy Park,0.0,18611.055,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-11-02,Khavda Renewable Energy Park,0.0,18655.865,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-11-03,Khavda Renewable Energy Park,0.0,18747.05,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-11-04,Khavda Renewable Energy Park,0.0,18716.72,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-11-05,Khavda Renewable Energy Park,0.0,18695.41,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-11-06,Khavda Renewable Energy Park,0.0,18690.998,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-11-07,Khavda Renewable Energy Park,0.0,18670.57,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-11-08,Khavda Renewable Energy Park,0.0,18741.234,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-11-09,Khavda Renewable Energy Park,0.0,18887.61,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-11-10,Khavda Renewable Energy Park,0.0,18871.975,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-11-11,Khavda Renewable Energy Park,0.0,18801.795,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-11-12,Khavda Renewable Energy Park,0.0,19062.266,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-11-13,Khavda Renewable Energy Park,0.0,19139.227,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-11-14,Khavda Renewable Energy Park,0.0,18938.771,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-11-15,Khavda Renewable Energy Park,0.0,19004.764,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-11-16,Khavda Renewable Energy Park,0.0,19023.367,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-11-17,Khavda Renewable Energy Park,0.0,19050.002,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-11-18,Khavda Renewable Energy Park,0.0,19147.545,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-11-19,Khavda Renewable Energy Park,0.0,18975.746,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-11-20,Khavda Renewable Energy Park,0.0,19116.316,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-11-21,Khavda Renewable Energy Park,0.0,18864.164,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-11-22,Khavda Renewable Energy Park,0.0,19024.875,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-11-23,Khavda Renewable Energy Park,0.0,19018.451,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-11-24,Khavda Renewable Energy Park,0.0,18936.342,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-11-25,Khavda Renewable Energy Park,0.0,19008.244,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-11-26,Khavda Renewable Energy Park,0.0,18982.697,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-11-27,Khavda Renewable Energy Park,0.0,19061.086,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-11-28,Khavda Renewable Energy Park,0.0,19024.396,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-11-29,Khavda Renewable Energy Park,0.0,19087.07,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-11-30,Khavda Renewable Energy Park,0.0,19077.938,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-12-01,Khavda Renewable Energy Park,0.0,19091.559,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-12-02,Khavda Renewable Energy Park,0.0,19128.508,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-12-03,Khavda Renewable Energy Park,0.0,13086.671,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-12-04,Khavda Renewable Energy Park,0.0,18977.441,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-12-05,Khavda Renewable Energy Park,0.0,18762.172,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-12-06,Khavda Renewable Energy Park,0.0,18628.352,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-12-07,Khavda Renewable Energy Park,0.0,19027.986,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-12-08,Khavda Renewable Energy Park,0.0,19046.447,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-12-09,Khavda Renewable Energy Park,0.0,19041.186,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-12-10,Khavda Renewable Energy Park,0.0,17835.68,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-12-11,Khavda Renewable Energy Park,0.0,18782.38,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-12-12,Khavda Renewable Energy Park,0.0,19087.385,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-12-13,Khavda Renewable Energy Park,0.0,19296.463,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-12-14,Khavda Renewable Energy Park,0.0,19447.082,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-12-15,Khavda Renewable Energy Park,0.0,19189.08,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-12-16,Khavda Renewable Energy Park,0.0,19449.254,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-12-17,Khavda Renewable Energy Park,0.0,8236.288,0.0,0.0,0.0,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
+2026-12-18,Khavda Renewable Energy Park,0.0,11136.75,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-12-19,Khavda Renewable Energy Park,0.0,10536.392,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-12-20,Khavda Renewable Energy Park,0.0,887.6266,0.0,0.0,0.0,MEDIUM,NORMAL_OPERATIONS,CLOUD_CURTAILMENT,Cloud cover and rainfall may reduce solar generation.
+2026-12-21,Khavda Renewable Energy Park,0.0,10218.679,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-12-22,Khavda Renewable Energy Park,0.0,19466.207,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-12-23,Khavda Renewable Energy Park,0.0,19465.354,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-12-24,Khavda Renewable Energy Park,0.0,19651.238,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-12-25,Khavda Renewable Energy Park,0.0,19116.559,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-12-26,Khavda Renewable Energy Park,0.0,19103.63,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-12-27,Khavda Renewable Energy Park,0.0,19269.162,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-12-28,Khavda Renewable Energy Park,0.0,19452.188,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-12-29,Khavda Renewable Energy Park,0.0,19722.334,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-12-30,Khavda Renewable Energy Park,0.0,19817.764,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2026-12-31,Khavda Renewable Energy Park,0.0,17731.965,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2027-01-01,Khavda Renewable Energy Park,0.0,17389.889,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2027-01-02,Khavda Renewable Energy Park,0.0,19135.922,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2027-01-03,Khavda Renewable Energy Park,0.0,19222.5,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2027-01-04,Khavda Renewable Energy Park,0.0,19046.383,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2027-01-05,Khavda Renewable Energy Park,0.0,19126.836,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
+2027-01-06,Khavda Renewable Energy Park,0.0,19315.121,0.0,0.0,0.0,LOW,NORMAL_OPERATIONS,NORMAL,Forecast indicates strong renewable output expected. Weather risks remain low.
